@@ -1,1 +1,3 @@
-
+Compiler: gcc (MinGW / Dev-C++)
+Standard: C99 / C11
+Build: gcc -Wall -Wextra -o hazard_logger detect_hazards.py
